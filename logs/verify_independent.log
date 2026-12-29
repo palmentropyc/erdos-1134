@@ -1,0 +1,19 @@
+=== Independent Check 1 (Memoized Recursion & Exact Fractions) ===
+  PASS: Independent Theorem 1 checks and negative control succeeded.
+=== Independent Check 2 (Exact Fraction Ping-Pong & Bottom-Up Sieve) ===
+  Bottom-up sieve at N=50000: |<F1:1>|=33334 (dens=0.6667 >= 1/16), |<F2:1>|=33335 (dens=0.6667 >= 1/32)
+  Negative control passed: rank-2 slopes in (M/6, M] grow as [16, 32, 48] (not O(1)).
+  PASS: Independent Theorem 2 checks and negative control succeeded.
+=== Independent Check 3 (50-Digit Decimal, Bottom-Up Sieve, Exponent DP to 10^18) ===
+  50-digit Decimal verified: t = 0.90052644282810938130..., v2/mu2 = 0.1784874965 < 0.18.
+  Bottom-up sieve verified D(N) >= N^t/(150*sqrt(log N)) for EVERY N in [2, 100000]; D(100000)=14878.
+  N=10^ 2: best_single_slope=11 at 2^2*3^2, eff_const=0.37322 >= 0.00667
+  N=10^ 4: best_single_slope=436 at 2^4*3^5, eff_const=0.33076 >= 0.00667
+  N=10^ 6: best_single_slope=19703 at 2^9*3^6, eff_const=0.28944 >= 0.00667
+  N=10^ 9: best_single_slope=11274066 at 2^13*3^10, eff_const=0.40325 >= 0.00667
+  N=10^12: best_single_slope=4950790605 at 2^15*3^15, eff_const=0.40650 >= 0.00667
+  N=10^15: best_single_slope=2050493623760 at 2^20*3^18, eff_const=0.37421 >= 0.00667
+  N=10^18: best_single_slope=834732990560494 at 2^27*3^20, eff_const=0.33175 >= 0.00667
+  PASS: Independent Theorem 3 checks and negative controls succeeded.
+
+ALL INDEPENDENT VERIFICATIONS PASSED in 0.08s.

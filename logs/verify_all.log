@@ -1,0 +1,22 @@
+=== Theorem 1: Sharp Multiset Upper Bound (ST26 Remark 3) ===
+  PASS: Theorem 1 positive and negative controls verified.
+=== Theorem 2: Multiplicative-Rank Lower Bounds for Free Systems ===
+  F1={2x+1,4x,4x+1}: free (0 collisions in 3279 words), non-covering mod 4, x=20000 -> distinct=13333, single_slope=5461 >= 1250.0
+  F2={2x,4x+2,4x+3}: free (0 collisions in 3279 words), non-covering mod 4, x=20000 -> distinct=13333, single_slope=5461 >= 625.0
+  K1={2x,3x+2,6x+3}: x=50000 -> distinct=19741, single_slope=4554 >= Thm 2(2) LB 62.70
+  K2={2x+1,3x,6x+2}: x=50000 -> distinct=16961, single_slope=4344 >= Thm 2(2) LB 82.85
+  4-map rank-2 {2,6,12,12} (sigma=0.86085): x=50000 -> distinct=5211, single_slope=1051 >= 7.58
+  PASS: Theorem 2 positive and negative controls verified.
+=== Theorem 3: Improved Explicit Lower Bound for Erdős #1134 ===
+  Canonical injectivity & phi intervals verified on all 4751 words with slope <= 10000.
+  Exact Doob h-transform, martingale E[M_tau]=0, Wald variance, and Markov P(E)>2/3 verified up to M=500.
+  N=     13: D(N)=     7, best_single_slope=    3 >= Thm 3 LB     0.04
+  N=     50: D(N)=    20, best_single_slope=    5 >= Thm 3 LB     0.11
+  N=    100: D(N)=    37, best_single_slope=   11 >= Thm 3 LB     0.20
+  N=   1000: D(N)=   266, best_single_slope=   75 >= Thm 3 LB     1.28
+  N=  10000: D(N)=  2011, best_single_slope=  436 >= Thm 3 LB     8.79
+  N=  50000: D(N)=  8040, best_single_slope= 1994 >= Thm 3 LB    34.54
+  N= 200000: D(N)= 27586, best_single_slope= 7247 >= Thm 3 LB   113.33
+  PASS: Theorem 3 positive and negative controls verified.
+
+ALL PRIMARY VERIFICATIONS PASSED in 0.04s.
